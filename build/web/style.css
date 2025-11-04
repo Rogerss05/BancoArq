@@ -1,0 +1,14 @@
+/* Pega aquí el CSS del proyecto anterior (el del tema oscuro) */
+:root {
+    --color-fondo: #121212;
+    --color-superficie: #1e1e1e;
+    --color-primario: #bb86fc;
+    --color-secundario: #03dac6;
+    --color-texto-principal: #e0e0e0;
+    --color-texto-secundario: #a0a0a0;
+    --color-borde: #333;
+    --color-error: #cf6679;
+}
+body { /* ...etc... */ }
+.container { /* ...etc... */ }
+/* (Copia todo el 'style.css' del proyecto anterior) */
